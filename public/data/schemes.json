@@ -1,0 +1,893 @@
+[
+  {
+    "id": "pmjay",
+    "name": "Ayushman Bharat PM-JAY",
+    "nameHindi": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना",
+    "category": "Healthcare",
+    "categoryHindi": "स्वास्थ्य",
+    "level": "Central",
+    "administering_body": "National Health Authority",
+    "benefits": "₹5,00,000 per year health coverage for secondary and tertiary hospitalization",
+    "benefitsHindi": "माध्यमिक और तृतीयक अस्पताल में भर्ती के लिए ₹5,00,000 प्रति वर्ष स्वास्थ्य कवरेज",
+    "eligibility": {
+      "age_min": 0,
+      "age_max": 120,
+      "income_max": 100000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "SECC 2011 Documentation",
+      "Income Certificate"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "SECC 2011 दस्तावेज",
+      "आय प्रमाण पत्र"
+    ],
+    "application_process": "Visit nearest Ayushman Mitra or apply online through PM-JAY portal",
+    "portal_url": "https://pmjay.gov.in",
+    "priority_level": 5
+  },
+  {
+    "id": "pmkisan",
+    "name": "PM-KISAN",
+    "nameHindi": "प्रधानमंत्री किसान सम्मान निधि",
+    "category": "Agriculture",
+    "categoryHindi": "कृषि",
+    "level": "Central",
+    "administering_body": "Ministry of Agriculture & Farmers Welfare",
+    "benefits": "₹6,000 per year in three equal installments via Direct Benefit Transfer",
+    "benefitsHindi": "प्रत्यक्ष लाभ हस्तांतरण के माध्यम से तीन समान किस्तों में ₹6,000 प्रति वर्ष",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "income_max": 1000000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Farmer"
+      ],
+      "is_farmer": true
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Land Records",
+      "Bank Account Details"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "भूमि अभिलेख",
+      "बैंक खाता विवरण"
+    ],
+    "application_process": "Register online through PM-KISAN portal with Aadhaar and bank details",
+    "portal_url": "https://pmkisan.gov.in",
+    "priority_level": 5
+  },
+  {
+    "id": "pmjdy",
+    "name": "Pradhan Mantri Jan Dhan Yojana",
+    "nameHindi": "प्रधानमंत्री जन धन योजना",
+    "category": "Financial Inclusion",
+    "categoryHindi": "वित्तीय समावेशन",
+    "level": "Central",
+    "administering_body": "Department of Financial Services",
+    "benefits": "Zero-balance bank account, RuPay debit card, ₹10,000 overdraft facility, insurance",
+    "benefitsHindi": "शून्य-शेष बैंक खाता, रुपे डेबिट कार्ड, ₹10,000 ओवरड्राफ्ट सुविधा, बीमा",
+    "eligibility": {
+      "age_min": 10,
+      "age_max": 120,
+      "income_max": 500000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Address Proof"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "पता प्रमाण"
+    ],
+    "application_process": "Visit nearest bank branch with Aadhaar and address proof",
+    "portal_url": "https://pmjdy.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "pmkvy",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+    "nameHindi": "प्रधानमंत्री कौशल विकास योजना 4.0",
+    "category": "Skill Development",
+    "categoryHindi": "कौशल विकास",
+    "level": "Central",
+    "administering_body": "Ministry of Skill Development and Entrepreneurship",
+    "benefits": "Free skill training with monetary rewards and certification",
+    "benefitsHindi": "मौद्रिक पुरस्कार और प्रमाणीकरण के साथ मुफ्त कौशल प्रशिक्षण",
+    "eligibility": {
+      "age_min": 15,
+      "age_max": 45,
+      "income_max": 500000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Student",
+        "Unemployed",
+        "Employee"
+      ]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Educational Certificates"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बैंक खाता विवरण",
+      "शैक्षिक प्रमाण पत्र"
+    ],
+    "application_process": "Register on Skill India Portal and enroll in training centers",
+    "portal_url": "https://www.skillindia.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "pmegp",
+    "name": "Prime Minister's Employment Generation Programme",
+    "nameHindi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम",
+    "category": "Employment",
+    "categoryHindi": "रोजगार",
+    "level": "Central",
+    "administering_body": "Ministry of MSME",
+    "benefits": "Subsidy for setting up micro-enterprises, up to ₹25 lakh loan",
+    "benefitsHindi": "सूक्ष्म उद्यम स्थापित करने के लिए सब्सिडी, ₹25 लाख तक का ऋण",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 65,
+      "income_max": 500000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Unemployed",
+        "Business Owner",
+        "Self-Employed"
+      ]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Educational Certificates",
+      "Caste Certificate",
+      "Project Report"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "शैक्षिक प्रमाण पत्र",
+      "जाति प्रमाण पत्र",
+      "परियोजना रिपोर्ट"
+    ],
+    "application_process": "Apply online through KVIC website with project proposal",
+    "portal_url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "priority_level": 4
+  },
+  {
+    "id": "pmay",
+    "name": "Pradhan Mantri Awas Yojana",
+    "nameHindi": "प्रधानमंत्री आवास योजना",
+    "category": "Housing",
+    "categoryHindi": "आवास",
+    "level": "Central",
+    "administering_body": "Ministry of Housing and Urban Affairs",
+    "benefits": "Interest subsidy and financial assistance for building/buying houses",
+    "benefitsHindi": "घर निर्माण/खरीद के लिए ब्याज सब्सिडी और वित्तीय सहायता",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 70,
+      "income_max": 1800000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Property Documents",
+      "Bank Account"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "आय प्रमाण पत्र",
+      "संपत्ति दस्तावेज",
+      "बैंक खाता"
+    ],
+    "application_process": "Apply through Common Service Centers or PMAY portal",
+    "portal_url": "https://pmaymis.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "nsp",
+    "name": "National Scholarship Portal",
+    "nameHindi": "राष्ट्रीय छात्रवृत्ति पोर्टल",
+    "category": "Education",
+    "categoryHindi": "शिक्षा",
+    "level": "Central",
+    "administering_body": "Ministry of Education",
+    "benefits": "Various scholarships for students from different categories",
+    "benefitsHindi": "विभिन्न श्रेणियों के छात्रों के लिए विभिन्न छात्रवृत्तियाँ",
+    "eligibility": {
+      "age_min": 10,
+      "age_max": 35,
+      "income_max": 800000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Student"
+      ],
+      "is_student": true
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Educational Certificates",
+      "Income Certificate",
+      "Caste Certificate",
+      "Bank Account"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "शैक्षिक प्रमाण पत्र",
+      "आय प्रमाण पत्र",
+      "जाति प्रमाण पत्र",
+      "बैंक खाता"
+    ],
+    "application_process": "Register on NSP portal and apply for relevant scholarships",
+    "portal_url": "https://scholarships.gov.in",
+    "priority_level": 5
+  },
+  {
+    "id": "pmsby",
+    "name": "Pradhan Mantri Suraksha Bima Yojana",
+    "nameHindi": "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "category": "Insurance",
+    "categoryHindi": "बीमा",
+    "level": "Central",
+    "administering_body": "Ministry of Finance",
+    "benefits": "₹2 lakh accidental death and disability insurance for ₹12 per year",
+    "benefitsHindi": "₹12 प्रति वर्ष के लिए ₹2 लाख आकस्मिक मृत्यु और विकलांगता बीमा",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 70,
+      "income_max": 1000000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बैंक खाता"
+    ],
+    "application_process": "Enroll through your bank branch or internet banking",
+    "portal_url": "https://www.jansuraksha.gov.in",
+    "priority_level": 3
+  },
+  {
+    "id": "pmjjby",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "nameHindi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+    "category": "Insurance",
+    "categoryHindi": "बीमा",
+    "level": "Central",
+    "administering_body": "Ministry of Finance",
+    "benefits": "₹2 lakh life insurance for ₹330 per year",
+    "benefitsHindi": "₹330 प्रति वर्ष के लिए ₹2 लाख जीवन बीमा",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 50,
+      "income_max": 1000000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बैंक खाता"
+    ],
+    "application_process": "Enroll through your bank branch or internet banking",
+    "portal_url": "https://www.jansuraksha.gov.in",
+    "priority_level": 3
+  },
+  {
+    "id": "pmuy",
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "nameHindi": "प्रधानमंत्री उज्ज्वला योजना",
+    "category": "Energy",
+    "categoryHindi": "ऊर्जा",
+    "level": "Central",
+    "administering_body": "Ministry of Petroleum and Natural Gas",
+    "benefits": "Free LPG connection to women from BPL families",
+    "benefitsHindi": "बीपीएल परिवारों की महिलाओं को मुफ्त एलपीजी कनेक्शन",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "income_max": 100000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all",
+      "gender": "Female"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "BPL Card",
+      "Address Proof",
+      "Bank Account"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बीपीएल कार्ड",
+      "पता प्रमाण",
+      "बैंक खाता"
+    ],
+    "application_process": "Apply through LPG distributor or online portal",
+    "portal_url": "https://www.pmuy.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "pmay_rural",
+    "name": "Pradhan Mantri Awas Yojana - Gramin",
+    "nameHindi": "प्रधानमंत्री आवास योजना - ग्रामीण",
+    "category": "Housing",
+    "categoryHindi": "आवास",
+    "level": "Central",
+    "administering_body": "Ministry of Rural Development",
+    "benefits": "₹1.2 lakh financial assistance for housing in plains, ₹1.3 lakh in hilly states",
+    "benefitsHindi": "मैदानी क्षेत्रों में आवास के लिए ₹1.2 लाख, पहाड़ी राज्यों में ₹1.3 लाख वित्तीय सहायता",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "income_max": 300000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Farmer",
+        "Manual Labor",
+        "Unemployed"
+      ]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Caste Certificate",
+      "Bank Account Details"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "आय प्रमाण पत्र",
+      "जाति प्रमाण पत्र",
+      "बैंक खाता विवरण"
+    ],
+    "application_process": "Apply through Gram Panchayat or PMAY-G portal",
+    "portal_url": "https://pmayg.nic.in",
+    "priority_level": 4
+  },
+  {
+    "id": "ayush_senior",
+    "name": "Ayushman Bharat for Senior Citizens 70+",
+    "nameHindi": "70+ वरिष्ठ नागरिकों के लिए आयुष्मान भारत",
+    "category": "Healthcare",
+    "categoryHindi": "स्वास्थ्य",
+    "level": "Central",
+    "administering_body": "National Health Authority",
+    "benefits": "₹5 lakh per year health coverage for all senior citizens aged 70 and above",
+    "benefitsHindi": "70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिकों के लिए ₹5 लाख प्रति वर्ष स्वास्थ्य कवरेज",
+    "eligibility": {
+      "age_min": 70,
+      "age_max": 120,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Age Proof"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "आयु प्रमाण"
+    ],
+    "application_process": "Automatic coverage for eligible seniors; verify at PMJAY portal",
+    "portal_url": "https://pmjay.gov.in",
+    "priority_level": 5
+  },
+  {
+    "id": "stand_up_india",
+    "name": "Stand Up India Scheme",
+    "nameHindi": "स्टैंड अप इंडिया योजना",
+    "category": "MSME/Women Entrepreneurship",
+    "categoryHindi": "MSME/महिला उद्यमिता",
+    "level": "Central",
+    "administering_body": "Ministry of Finance",
+    "benefits": "₹10 lakh to ₹1 crore loans for SC/ST/Women entrepreneurs",
+    "benefitsHindi": "SC/ST/महिला उद्यमियों के लिए ₹10 लाख से ₹1 करोड़ तक ऋण",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Self-Employed",
+        "Entrepreneur"
+      ],
+      "gender": "Female"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Business Plan",
+      "Category/Gender Certificate",
+      "Bank Account Details"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "व्यवसाय योजना",
+      "श्रेणी/लिंग प्रमाण पत्र",
+      "बैंक खाता विवरण"
+    ],
+    "application_process": "Apply through participating banks or SIDBI portal",
+    "portal_url": "https://www.standupmitra.in",
+    "priority_level": 4
+  },
+  {
+    "id": "atal_pension",
+    "name": "Atal Pension Yojana",
+    "nameHindi": "अटल पेंशन योजना",
+    "category": "Pension",
+    "categoryHindi": "पेंशन",
+    "level": "Central",
+    "administering_body": "Pension Fund Regulatory and Development Authority",
+    "benefits": "Guaranteed pension of ₹1,000 to ₹5,000 per month after 60 years",
+    "benefitsHindi": "60 वर्ष के बाद ₹1,000 से ₹5,000 प्रति माह की गारंटीड पेंशन",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 40,
+      "income_max": 1000000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Mobile Number"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बैंक खाता विवरण",
+      "मोबाइल नंबर"
+    ],
+    "application_process": "Open account through any bank branch",
+    "portal_url": "https://npscra.nsdl.co.in/apy",
+    "priority_level": 4
+  },
+  {
+    "id": "swachh_bharat",
+    "name": "Swachh Bharat Mission - Gramin",
+    "nameHindi": "स्वच्छ भारत मिशन - ग्रामीण",
+    "category": "Sanitation",
+    "categoryHindi": "स्वच्छता",
+    "level": "Central",
+    "administering_body": "Ministry of Jal Shakti",
+    "benefits": "₹12,000 financial assistance for household toilet construction",
+    "benefitsHindi": "घरेलू शौचालय निर्माण के लिए ₹12,000 वित्तीय सहायता",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "income_max": 500000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "House Ownership Proof"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बैंक खाता विवरण",
+      "घर का स्वामित्व प्रमाण"
+    ],
+    "application_process": "Apply through Gram Panchayat or SBM-G portal",
+    "portal_url": "https://swachhbharatmission.gov.in/sbmcms/index.htm",
+    "priority_level": 3
+  },
+  {
+    "id": "ujjwala",
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "nameHindi": "प्रधानमंत्री उज्ज्वला योजना",
+    "category": "Energy/Women Welfare",
+    "categoryHindi": "ऊर्जा/महिला कल्याण",
+    "level": "Central",
+    "administering_body": "Ministry of Petroleum & Natural Gas",
+    "benefits": "Free LPG connection to BPL women with deposit and stove subsidy",
+    "benefitsHindi": "BPL महिलाओं को जमा राशि और चूल्हा सब्सिडी के साथ मुफ्त LPG कनेक्शन",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "income_max": 100000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": "all",
+      "gender": "Female"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "BPL Card/Certificate",
+      "Bank Account Details",
+      "Address Proof"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "BPL कार्ड/प्रमाण पत्र",
+      "बैंक खाता विवरण",
+      "पता प्रमाण"
+    ],
+    "application_process": "Apply through oil marketing company distributors",
+    "portal_url": "https://www.pmuy.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "up_kanya_sumangala",
+    "name": "Mukhyamantri Kanya Sumangala Yojana (UP)",
+    "nameHindi": "मुख्यमंत्री कन्या सुमंगला योजना (UP)",
+    "category": "Education/Girl Child",
+    "categoryHindi": "शिक्षा/बालिका",
+    "level": "State - Uttar Pradesh",
+    "administering_body": "Women & Child Development Department, UP",
+    "benefits": "₹25,000 in stages from birth to graduation for girl child",
+    "benefitsHindi": "जन्म से स्नातक तक बालिका के लिए चरणों में ₹25,000",
+    "eligibility": {
+      "age_min": 0,
+      "age_max": 25,
+      "income_max": 300000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "occupations": "all",
+      "gender": "Female"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Birth Certificate",
+      "Income Certificate",
+      "Bank Account Details"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "जन्म प्रमाण पत्र",
+      "आय प्रमाण पत्र",
+      "बैंक खाता विवरण"
+    ],
+    "application_process": "Apply online through MKSY UP portal",
+    "portal_url": "https://mksy.up.gov.in",
+    "priority_level": 5
+  },
+  {
+    "id": "tn_kalaignar_women",
+    "name": "Kalaignar's Women Rights Scheme (Tamil Nadu)",
+    "nameHindi": "कलैगनार महिला अधिकार योजना (तमिलनाडु)",
+    "category": "Women Welfare",
+    "categoryHindi": "महिला कल्याण",
+    "level": "State - Tamil Nadu",
+    "administering_body": "Government of Tamil Nadu",
+    "benefits": "₹1,000 per month unconditional cash transfer to women",
+    "benefitsHindi": "महिलाओं को बिना शर्त ₹1,000 प्रति माह नकद हस्तांतरण",
+    "eligibility": {
+      "age_min": 21,
+      "age_max": 60,
+      "income_max": 250000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": [
+        "Tamil Nadu"
+      ],
+      "occupations": "all",
+      "gender": "Female"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank Account Details"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "राशन कार्ड",
+      "बैंक खाता विवरण"
+    ],
+    "application_process": "Apply through Tamil Nadu government portals",
+    "portal_url": "https://tn.gov.in",
+    "priority_level": 5
+  },
+  {
+    "id": "maha_majhi_ladki",
+    "name": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+    "nameHindi": "मुख्यमंत्री माझी लाडकी बहीण योजना (महाराष्ट्र)",
+    "category": "Women/Education",
+    "categoryHindi": "महिला/शिक्षा",
+    "level": "State - Maharashtra",
+    "administering_body": "Government of Maharashtra",
+    "benefits": "Education and welfare support for girls from EWS families",
+    "benefitsHindi": "EWS परिवारों की लड़कियों के लिए शिक्षा और कल्याण सहायता",
+    "eligibility": {
+      "age_min": 5,
+      "age_max": 25,
+      "income_max": 250000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": [
+        "Maharashtra"
+      ],
+      "occupations": "all",
+      "gender": "Female"
+    },
+    "documents": [
+      "Aadhaar Card",
+      "School Enrollment Certificate",
+      "Income Certificate",
+      "Caste Certificate"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "स्कूल नामांकन प्रमाण पत्र",
+      "आय प्रमाण पत्र",
+      "जाति प्रमाण पत्र"
+    ],
+    "application_process": "Apply through Maharashtra state portal",
+    "portal_url": "https://www.maharashtra.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "eshram",
+    "name": "e-Shram Portal",
+    "nameHindi": "ई-श्रम पोर्टल",
+    "category": "Social Security/Labor",
+    "categoryHindi": "सामाजिक सुरक्षा/श्रम",
+    "level": "Central",
+    "administering_body": "Ministry of Labour & Employment",
+    "benefits": "National database of unorganized workers with social security benefits linkage",
+    "benefitsHindi": "सामाजिक सुरक्षा लाभ लिंकेज के साथ असंगठित श्रमिकों का राष्ट्रीय डेटाबेस",
+    "eligibility": {
+      "age_min": 16,
+      "age_max": 59,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Manual Labor",
+        "Self-Employed",
+        "Farmer",
+        "Domestic Worker"
+      ]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Mobile Number"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "बैंक खाता विवरण",
+      "मोबाइल नंबर"
+    ],
+    "application_process": "Register online on e-Shram portal or through CSC",
+    "portal_url": "https://eshram.gov.in",
+    "priority_level": 4
+  },
+  {
+    "id": "mudra_yojana",
+    "name": "Pradhan Mantri MUDRA Yojana",
+    "nameHindi": "प्रधानमंत्री मुद्रा योजना",
+    "category": "MSME/Finance",
+    "categoryHindi": "MSME/वित्त",
+    "level": "Central",
+    "administering_body": "Ministry of Finance",
+    "benefits": "Loans up to ₹10 lakh for micro enterprises (Shishu: ₹50k, Kishore: ₹50k-₹5L, Tarun: ₹5L-₹10L)",
+    "benefitsHindi": "सूक्ष्म उद्यमों के लिए ₹10 लाख तक ऋण (शिशु: ₹50k, किशोर: ₹50k-₹5L, तरुण: ₹5L-₹10L)",
+    "eligibility": {
+      "age_min": 18,
+      "age_max": 120,
+      "income_max": 5000000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Self-Employed",
+        "Entrepreneur",
+        "Small Business"
+      ]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Business Plan",
+      "Bank Account Details",
+      "Address Proof"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "व्यवसाय योजना",
+      "बैंक खाता विवरण",
+      "पता प्रमाण"
+    ],
+    "application_process": "Apply through banks, NBFCs, or MFIs",
+    "portal_url": "https://www.mudra.org.in",
+    "priority_level": 4
+  },
+  {
+    "id": "khelo_india",
+    "name": "Khelo India Scheme",
+    "nameHindi": "खेलो इंडिया योजना",
+    "category": "Sports/Youth Development",
+    "categoryHindi": "खेल/युवा विकास",
+    "level": "Central",
+    "administering_body": "Ministry of Youth Affairs and Sports",
+    "benefits": "₹5 lakh per annum scholarship for talented athletes, sports infrastructure development",
+    "benefitsHindi": "प्रतिभाशाली एथलीटों के लिए ₹5 लाख प्रति वर्ष छात्रवृत्ति, खेल बुनियादी ढांचा विकास",
+    "eligibility": {
+      "age_min": 8,
+      "age_max": 25,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS",
+        "General"
+      ],
+      "states": "all",
+      "occupations": [
+        "Student",
+        "Athlete"
+      ]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Sports Achievement Certificates",
+      "Age Proof",
+      "School/College Certificate"
+    ],
+    "documentsHindi": [
+      "आधार कार्ड",
+      "खेल उपलब्धि प्रमाण पत्र",
+      "आयु प्रमाण",
+      "स्कूल/कॉलेज प्रमाण पत्र"
+    ],
+    "application_process": "Selection through Khelo India competitions and talent identification",
+    "portal_url": "https://kheloindia.gov.in",
+    "priority_level": 3
+  }
+]
